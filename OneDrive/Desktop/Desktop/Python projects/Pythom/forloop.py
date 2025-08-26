@@ -1,0 +1,5 @@
+candies=10
+for i in range(candies):
+    print("Given to a friend")
+    if candies -i==5:
+        print(candies)
